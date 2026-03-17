@@ -1,0 +1,5 @@
+{
+  "name": "Ray Tracing Simulation",
+  "description": "A real-time ray tracing simulation featuring metallic spheres suspended above a street scene with adjustable material properties.",
+  "requestFramePermissions": []
+}
